@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yinyu Remi AFANYU | Portfolio</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif; }
+    body { background-color: #0b0f19; color: #e0e0e0; line-height:1.6; }
+
+    /* Marquee */
+    .marquee {
+      background: #0044ff;
+      color: #00ff9d;
+      padding: 0.8rem 0;
+      font-weight: bold;
+      overflow: hidden;
+      white-space: nowrap;
+      box-shadow: 0 4px 10px rgba(0, 255, 157, 0.3);
+    }
+    .marquee span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 15s linear infinite;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    header { text-align:center; padding:2rem 1rem; }
+    header h1 { font-size:2rem; letter-spacing:2px; }
+    header p { font-size:1.1rem; margin-top:0.5rem; }
+
+    .hero { text-align:center; padding:2rem 1rem; }
+    .hero img {
+      width:200px; height:200px; border-radius:50%; border:3px solid #00ff9d;
+      margin-top:1rem; box-shadow:0 0 15px #00ff9d;
+    }
+
+    section { padding:2rem 1rem; max-width:800px; margin:auto; }
+    section h2 {
+      color:#00ff9d; border-left:5px solid #0044ff; padding-left:10px;
+      margin-bottom:1rem; font-size:1.5rem;
+    }
+
+    .about, .learn, .contact, .rating {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius:10px; padding:1.5rem; margin-bottom:1.5rem;
+      box-shadow: 0 0 10px rgba(0,255,157,0.1);
+    }
+
+    /* Social icons */
+    .socials { display:flex; justify-content:center; gap:1rem; margin-top:1rem; }
+    .socials a { display:inline-block; width:50px; height:50px; background:#0044ff; color:#00ff9d;
+      border-radius:50%; text-align:center; line-height:50px; font-size:1.5rem; transition:0.3s; }
+    .socials a:hover { transform: scale(1.2); background:#00ff9d; color:#0044ff; }
+
+    /* Rating buttons */
+    .rating button {
+      background:#0044ff; color:#00ff9d; border:none; margin:0.3rem; padding:0.5rem 1rem;
+      border-radius:5px; font-weight:bold; cursor:pointer; transition:0.3s;
+    }
+    .rating button:hover { background:#00ff9d; color:#0044ff; transform: scale(1.1); }
+
+    footer {
+      background:#040608; color:#00ff9d; text-align:center; padding:1.5rem 1rem;
+      font-size:0.9rem; border-top:2px solid #0044ff;
+    }
+    footer a { color:#00ff9d; text-decoration:none; }
+    footer a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+
+  <!-- Marquee -->
+  <div class="marquee"><span>🔥 Welcome to Yinyu Remi AFANYU's Website 🔥💻</span></div>
+
+  <header>
+    <h1>Yinyu Remi AFANYU</h1>
+    <p>A student trying to show up my talents</p>
+  </header>
+
+  <div class="hero">
+    <img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/hacker-1839876_1280.jpg" alt="Programmer and Cybersecurity">
+  </div>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I’m <strong>Yinyu Remi AFANYU</strong>, a passionate student with strong interests in 
+      <b>programming</b>, <b>AI</b>, and <b>cybersecurity</b>. I love learning, building, and sharing 
+      tech ideas that can inspire others.
+    </p>
+  </section>
+
+  <section class="learn">
+    <h2>What You Can Learn From Me</h2>
+    <p>You can learn how to:</p>
+    <ul>
+      <li>Code in Python and HTML</li>
+      <li>Create personal websites and projects</li>
+      <li>Understand AI, automation, and cybersecurity basics</li>
+    </ul>
+  </section>
+
+  <section class="rating">
+    <h2>Rate My Work ⭐</h2>
+    <p>Click a star to rate:</p>
+    <button>⭐ 1</button>
+    <button>⭐⭐ 2</button>
+    <button>⭐⭐⭐ 3</button>
+    <button>⭐⭐⭐⭐ 4</button>
+    <button>⭐⭐⭐⭐⭐ 5</button>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <p>Reach out to me on social platforms:</p>
+    <div class="socials">
+      <a href="https://wa.me/677208343" target="_blank" title="WhatsApp">📱</a>
+      <a href="https://www.tiktok.com/@yinyuremi" target="_blank" title="TikTok">🎵</a>
+      <a href="https://www.instagram.com/yinyuremiafanyu" target="_blank" title="Instagram">📸</a>
+      <a href="https://www.youtube.com/@yinyuremi" target="_blank" title="YouTube">▶️</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>📞 677208343 | Facebook: 
+      <a href="https://www.facebook.com/YinyuRemi" target="_blank">Yinyu Remi</a> | 
+      <a href="https://www.facebook.com/YinyuRemiPage" target="_blank">Page</a>
+    </p>
+    <p>© 2025 Yinyu Remi AFANYU | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
